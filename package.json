@@ -1,0 +1,11 @@
+{
+  "name": "js-interview-patterns",
+  "version": "1.0.0",
+  "description": "Pattern programs and common JavaScript / DSA interview questions with clean, tested solutions",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "patterns": "node patterns/print-all.js"
+  },
+  "license": "MIT"
+}
